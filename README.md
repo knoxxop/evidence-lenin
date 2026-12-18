@@ -30,13 +30,23 @@ Demonstrates real-time handling of `GUILD_MEMBER_ADD`, `GUILD_MEMBER_UPDATE`, in
 
 ---
 
-### 3. Message Content Intent (`MESSAGE_CONTENT`)
+### 3. Guild Presences Intent (`GUILD_PRESENCES`)
+Demonstrates the `presencerole` configuration interface used to grant or revoke a non-admin role in real time based on a member's Discord Custom Status keyword.
+
+- **Presence Role Management Panel:** [`guild-presences/presencerole-panel.png`](./guild-presences/presencerole-panel.png)
+  ![Presence Role Management Panel](./guild-presences/presencerole-panel.png)
+
+> *Additional live demo showing the role being assigned/removed on a `PRESENCE_UPDATE` Custom Status change (and `spotify`/`snow` Rich Presence output) will be added as captured.*
+
+---
+
+### 4. Message Content Intent (`MESSAGE_CONTENT`)
 Demonstrates automated reading of a guild message that does **not** mention the bot to trigger a server-configured `autoresponder` rule.
 
 - **AutoResponder Trigger (non-bot mention):** [`message-content/autoresponder-demo.png`](./message-content/autoresponder-demo.png)
   ![AutoResponder Demo](./message-content/autoresponder-demo.png)
 
-> *Additional demonstrations for AutoMod (`antilink`, `antibadword`, `mediachannel`), `messageLogs`, and `GUILD_PRESENCES` (`presencerole`, `spotify`/`snow`) will be added here as captured.*
+> *Additional demonstrations for AutoMod (`antilink`, `antibadword`, `mediachannel`) and `messageLogs` will be added here as captured.*
 
 ---
 
